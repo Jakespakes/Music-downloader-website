@@ -1,0 +1,52 @@
+.main-body {
+    margin-top: 6rem;
+}
+
+.main-body-header {
+    padding-bottom: 0.8rem;
+    border-bottom: 1.5px solid #48607C;
+}
+
+.main-body-listing {
+    background-color: red;
+    padding: 1rem;
+    margin-left: 1rem;
+
+    text-align: center;
+    display: inline-flex;
+    gap: 1rem;
+}
+
+.listing-object {
+    background-color: orange;
+    color: black;
+    padding: 1rem;
+
+    p {
+        margin: 0;
+    }
+
+    display: block;
+
+    img {
+        border-radius: 0.9rem;
+        width: 160px;
+        height: 180px;
+    }
+
+    h4 {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+}
+
+.listing-picture {
+    background-color: grey;
+    color: black;
+
+    width: 160px;
+    height: 180px;
+    border-radius: var(--border-radius);
+
+    align-content: center;
+}

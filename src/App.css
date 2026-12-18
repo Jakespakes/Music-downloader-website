@@ -1,0 +1,26 @@
+/* 
+  BUTTONS 
+*/
+
+.clickable-button {
+  background-color: #adcbf5;
+  color: black;
+
+  padding: 0.5rem;
+  padding-left: 0.8rem;
+  padding-right: 0.8rem;
+
+  border-radius: var(--border-radius);
+  border: 1px solid black;
+
+  transition-duration: 0.2s;
+}
+
+.clickable-button:hover {
+  cursor: pointer;
+  color: white;
+  border: 1px solid white;
+  background-color: #0B203D;
+  box-shadow: 0 0.6em 1.2em color-mix(in srgb, pink 35%, transparent);
+  transform: translateY(-1px);
+}

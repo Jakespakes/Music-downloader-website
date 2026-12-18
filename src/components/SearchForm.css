@@ -1,0 +1,74 @@
+.nav-form button {
+    border: none;
+    background: none;
+    color: #8b8ba7;
+    width: 17px;
+    padding: 0;
+    flex-shrink: 0;
+}
+
+.nav-form {
+    --timing: 0.3s;
+
+    width: 20rem;
+    height: 2.5rem;
+    padding-inline: 0.8em;
+
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: var(--border-radius);
+    background: rgb(8, 8, 8);
+}
+
+.nav-form-input {
+    min-width: 0;
+    height: 100%;
+    padding-inline: 0.5em;
+    padding-block: 0.7em;
+
+    font-size: 0.9rem;
+    background-color: transparent;
+    flex: 1;
+    border: none;
+    color: white;
+}
+
+.nav-form-input:focus {
+    outline: none;
+}
+
+.nav-form:before {
+    content: "";
+    position: absolute;
+    background: white;
+    transform: scaleX(0);
+    transform-origin: center;
+    height: 2px;
+    left: calc(0.4rem + 1px);
+    right: calc(0.4rem + 1px);
+    bottom: 0;
+    border-radius: 1px;
+    transition: transform var(--timing) ease;
+}
+
+.nav-form:focus-within:before {
+    transform: scale(1);
+}
+
+.nav-form-reset {
+    border: none;
+    background: none;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.nav-form-input:not(:placeholder-shown)~.nav-form-reset {
+    opacity: 1;
+    visibility: visible;
+}
+
+.nav-form svg {
+    width: 1rem;
+    margin-top: 3px;
+}
